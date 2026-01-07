@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Inventory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h2>Smither Home Inventory</h2>
+
+<input type="file" id="photo" accept="image/*" capture="environment" />
+<input type="text" id="name" placeholder="Object name" />
+<button onclick="saveItem()">Save Item</button>
+
+<hr />
+
+<div id="items"></div>
+
+
+<div id="item-detail" style="display:none;">
+  <h2>Item Detail</h2>
+
+  <img id="detail-image" width="300" />
+
+  <label>Name</label>
+  <input id="detail-name" />
+
+  <label>Description</label>
+  <textarea id="detail-description"></textarea>
+
+  <label>Low Value</label>
+  <input id="detail-low" type="number" />
+
+  <label>Medium Value</label>
+  <input id="detail-medium" type="number" />
+
+  <label>High Value</label>
+  <input id="detail-high" type="number" />
+
+  <button onclick="saveItemDetail()">Save</button>
+  <button onclick="closeDetail()">Close</button>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
